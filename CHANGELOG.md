@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.3 - 2026-11-06
+
+Remove orphan **DevArt Sources Updates** site (private `update.xml` URL caused Joomla “Could not open update site”). Pin Sources companion **1.0.2** (no public updateservers; companion-only). Requires Joomla 6.0+ and PHP 8.3.0+. No database schema changes.
+
+- Fix: installer deletes stale Sources update-site rows on install/update
+- Fix: bundled `pkg_devartsources` **1.0.2** (never-downgrade when older)
+
 ## 2.0.2 - 2026-10-31
 
 Cache resilience, Events source reliability, multi-card image polish, and Sources companion **1.0.1**. Requires Joomla 6.0+ and PHP 8.3.0+. No database schema changes. Bundled `pkg_devartsources` upgrades to **1.0.1** when missing or older (never downgrades).

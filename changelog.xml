@@ -4,6 +4,21 @@
     <changelog>
         <element>pkg_devartslider</element>
         <type>package</type>
+        <version>2.0.3</version>
+        <fix>
+            <item>Remove orphan DevArt Sources Updates site on install/update (companion-only; private update.xml URL 404)</item>
+            <item>Pin Sources companion 1.0.2 (no public updateservers; cleans stale update sites)</item>
+        </fix>
+        <note>
+            <item>No database schema changes</item>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+        </note>
+    </changelog>
+
+
+    <changelog>
+        <element>pkg_devartslider</element>
+        <type>package</type>
         <version>2.0.2</version>
         <fix>
             <item>Thumb encode .lock/.tmp siblings removed after write; Clear image cache + retention GC include them</item>
